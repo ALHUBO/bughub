@@ -1,0 +1,8 @@
+node_modules/
+.env
+npm-debug.log*
+
+# Los archivos multimedia pueden ser demasiado grandes para Git.
+media/*
+!media/.gitkeep
+!media/README.md

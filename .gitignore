@@ -1,0 +1,67 @@
+# Dependencies
+**/node_modules/
+
+# Environment files and local secrets
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+
+# Logs and runtime files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+*.pid.lock
+
+# Expo / React Native generated files
+**/.expo/
+**/.expo-shared/
+**/.metro-health-check*
+**/expo-env.d.ts
+**/web-build/
+**/dist/
+/BugHub/android/
+/BugHub/ios/
+
+# Android / Gradle build state
+**/.gradle/
+**/.gradle-user-home/
+**/.kotlin/
+**/.cxx/
+**/build/
+**/local.properties
+*.apk
+*.aab
+*.hprof
+
+# Test and tooling output
+**/coverage/
+**/.cache/
+**/.parcel-cache/
+**/*.tsbuildinfo
+
+# Local media served by BugHub_server
+/BugHub_server/media/*
+!/BugHub_server/media/.gitkeep
+!/BugHub_server/media/README.md
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+**/.idea/
+**/.vscode/
+*.swp
+*.swo
+*.orig.*
+
